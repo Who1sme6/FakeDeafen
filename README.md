@@ -17,7 +17,7 @@ You need Vencord [built from source](https://docs.vencord.dev/installing/). The 
 
 ```bash
 cd src/userplugins
-git clone https://github.com/USERNAME/FakeDeafen.git fakeDeafen
+git clone https://github.com/Who1sme6/FakeDeafen.git fakeDeafen
 ```
 
 The plugin entry file must be `src/userplugins/fakeDeafen/index.tsx`.
