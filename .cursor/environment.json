@@ -1,0 +1,10 @@
+{
+    "name": "FakeDeafen (Vencord userplugin)",
+    "install": "bash scripts/setup-dev-env.sh",
+    "terminals": [
+        {
+            "name": "vencord-watch",
+            "command": "bash scripts/watch-plugin.sh"
+        }
+    ]
+}
